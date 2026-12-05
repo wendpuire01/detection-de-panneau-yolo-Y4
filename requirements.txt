@@ -1,0 +1,17 @@
+# Environnement du projet (Python 3.9 à 3.12 conseillé ; testé ici avec Python 3.13)
+# Sur GPU NVIDIA, installer d'abord torch avec CUDA (voir le notebook INSTALL des TPs).
+torch>=2.6
+torchvision>=0.21
+ultralytics>=8.3.55
+onnx>=1.17
+onnxslim
+onnxruntime>=1.20
+opencv-python>=4.10
+numpy
+pandas
+matplotlib
+pyyaml
+gradio>=5
+notebook
+ipykernel
+nbconvert
